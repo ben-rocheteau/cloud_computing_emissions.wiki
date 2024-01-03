@@ -6,6 +6,7 @@ Function Call | get_workflows_from_repo(token, user_name, name_repo, page_nb)
 What the Function Does | Pulls the requested page of [workflow runs](https://docs.github.com/fr/rest/actions/workflow-runs?apiVersion=2022-11-28#list-workflow-runs-for-a-repository).
 Imports | N/A
 Sources | N/A
+Calls | N/A
 Generates | N/A
 
 ## Inputs:
