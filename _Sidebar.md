@@ -1,5 +1,5 @@
-[[Project Overview]]
-[[Getting Carbon Emission Estimates for a GitHub Repo]]
+- [[Project Overview]]
+- [[Getting Carbon Emission Estimates for a GitHub Repo]]
 
 <details open>
 <summary>Functions</summary>
