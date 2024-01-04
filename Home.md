@@ -8,8 +8,8 @@ Here we will detail the functions the code uses and the flow of our code.
 
 # Table of Contents
 
-[[Project Overview]]
-[[Getting Carbon Emission Estimates for a GitHub Repo]]
+- [[Project Overview]]
+- [[Getting Carbon Emission Estimates for a GitHub Repo]]
 
 <details open>
 <summary>Functions</summary>
