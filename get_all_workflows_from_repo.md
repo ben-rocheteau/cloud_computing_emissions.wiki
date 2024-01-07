@@ -1,6 +1,6 @@
 # Getting all Workflows from a GitHub Repo
 
-File Name | DataMining_Project.ipynb
+File Name | `DataMining_Project.ipynb`, `1_Functions/get_carbon_estimates.py`
 ---|---
 Function Call | get_all_workflows_from_repo(token, user_name, name_repo)
 What the Function Does | Pulls all GitHub Actions from repo.
