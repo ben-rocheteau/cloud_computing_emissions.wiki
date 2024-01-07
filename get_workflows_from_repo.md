@@ -1,6 +1,6 @@
 # Getting a Page of Workflows from a GitHub Repo
 
-File Name | DataMining_Project.ipynb
+File Name | `DataMining_Project.ipynb`, `1_Functions/pull_from_github.py`
 ---|---
 Function Call | get_workflows_from_repo(token, user_name, name_repo, page_nb)
 What the Function Does | Pulls the requested page of [workflow runs](https://docs.github.com/fr/rest/actions/workflow-runs?apiVersion=2022-11-28#list-workflow-runs-for-a-repository).
