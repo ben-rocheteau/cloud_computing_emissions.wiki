@@ -1,6 +1,6 @@
 # Getting all Jobs from a GitHub Run
 
-File Name | DataMining_Project.ipynb
+File Name | `DataMining_Project.ipynb`, `1_Functions/pull_from_github.py`
 ---|---
 Function Call | get_jobs_from_run(token, username, name_repo, df_runs)
 What the Function Does | Pulls all the [jobs](https://docs.github.com/fr/rest/actions/workflow-jobs?apiVersion=2022-11-28#get-a-job-for-a-workflow-run) from a workflow run.
